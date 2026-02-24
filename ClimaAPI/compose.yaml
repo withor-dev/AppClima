@@ -1,0 +1,7 @@
+﻿services:
+  climaapi:
+    image: climaapi
+    build:
+      context: .
+      dockerfile: ClimaAPI/Dockerfile
+

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dashboard Climático</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </head>
+    <body>
+        <header>
+            <h1>Monitoramento Climático</h1>
+            <div class="controls">
+                <select id="cidades">
+                    <option value="Curitiba">Curitiba</option>
+                    <option value="São Paulo">São Paulo</option>
+                    <option value="Rio de Janeiro">Rio de Janeiro</option>
+                    <option value="Brasília">Brasília</option>
+                </select>
+                <button onclick="carregarDashboard()">Atualizar</button>
+            </div>
+        </header>
+
+        <main class="dashboard">
+            <section class="stats-container">
+                <div class="card">
+                    <h3>Média Hoje</h3>
+                    <p id="temperatura">--°C</p>
+                </div>
+                <div class="card">
+                    <h3>Mínima</h3>
+                    <p id="temperaturaMinima">--°C</p>
+                </div>
+                <div class="card">
+                    <h3>Máxima</h3>
+                    <p id="temperaturaMaxima">--°C</p>
+                </div>
+            </section>
+
+            <section class="charts-container">
+                <div class="chart-box">
+                    <canvas id="graficoEvolucao"></canvas>
+                </div>
+                <div class="chart-box">
+                    <canvas id="graficoComparacao"></canvas>
+                </div>
+            </section>
+        </main>
+
+        <script src="app.js"></script>
+    </body>
+</html>

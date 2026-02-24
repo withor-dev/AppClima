@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ClimaAPI</name>
+    </assembly>
+    <members>
+        <member name="T:ClimaAPI.Controllers.ClimaController">
+            <summary>
+            Gerencia as operações de consulta de dados climatológicos históricos e estatísticos.
+            </summary>
+        </member>
+        <member name="M:ClimaAPI.Controllers.ClimaController.BuscarHistorico(System.String,System.Nullable{System.DateTime},System.Nullable{System.DateTime})">
+            <summary>
+            Recupera o histórico de temperaturas de uma cidade específica.
+            </summary>
+            <remarks>
+            Retorna uma lista de registros contendo temperatura, mínima, máxima e data/hora da captura.
+            </remarks>
+            <param name="cidade">O nome da cidade (ex: Curitiba, Sao Paulo).</param>
+            <param name="dataInicio">Data inicial opcional (formato YYYY-MM-DD).</param>
+            <param name="dataFim">Data final opcional (formato YYYY-MM-DD).</param>
+            <returns>Uma lista de registros climáticos.</returns>
+        </member>
+        <member name="M:ClimaAPI.Controllers.ClimaController.BuscarResumoDiario(System.String)">
+            <summary>
+            Obtém o resumo estatístico do dia atual.
+            </summary>
+            <remarks>
+            Calcula e retorna os dados consolidados do dia corrente.
+            </remarks>
+            <param name="cidade">O nome da cidade para filtrar.</param>
+            <returns>Objeto contendo a média, mínima, máxima e contagem de registros.</returns>
+        </member>
+    </members>
+</doc>
